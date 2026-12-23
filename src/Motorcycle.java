@@ -9,6 +9,11 @@ public class Motorcycle extends Vehicle {
         this.hasSidecar = hasSidecar;
     }
 
+    public Motorcycle(String brand, int year, boolean hasSidecar, Driver driver) {
+        this(brand, year, hasSidecar);
+        assignDriver(driver);
+    }
+
     public boolean hasSidecar() {
         return hasSidecar;
     }

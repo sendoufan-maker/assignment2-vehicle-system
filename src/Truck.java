@@ -17,6 +17,11 @@ public class Truck extends Vehicle {
         this.numAxles = numAxles;
     }
 
+    public Truck(String brand, int year, double capacity, int numAxles, Driver driver) {
+        this(brand, year, capacity, numAxles);
+        assignDriver(driver);
+    }
+
     public double getCapacity() {
         return capacity;
     }
