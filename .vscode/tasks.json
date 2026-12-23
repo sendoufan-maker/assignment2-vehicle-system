@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Launch Main",
+			"type": "shell",
+			"command": "java",
+			"args": [
+				"-cp",
+				"out",
+				"Main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

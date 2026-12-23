@@ -83,8 +83,9 @@ The compiler creates `out` if needed. Alternatively, change into `src` and run
 **VS Code:** Open the repository root, install Microsoft's **Extension Pack
 for Java**, then select **Run and Debug > Main**. The checked-in configuration
 recognizes `src` and `tests` as source folders. If PowerShell blocks
-`debugjava.ps1`, run `java -cp out Main` directly instead; it does not need
-that script. If a newer JDK compiled the files but your PATH uses Java 8,
+`debugjava.ps1`, select **Terminal > Run Task > Launch Main** or run
+`java -cp out Main` directly instead; neither needs that script. If a newer
+JDK compiled the files but your PATH uses Java 8,
 recompile with `javac --release 8 -d out src\*.java` (PowerShell) or
 `javac --release 8 -d out src/*.java` (macOS / Linux).
 
