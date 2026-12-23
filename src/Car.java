@@ -17,6 +17,11 @@ public class Car extends Vehicle {
         this.fuelType = fuelType;
     }
 
+    public Car(String brand, int year, int doors, String fuelType, Driver driver) {
+        this(brand, year, doors, fuelType);
+        assignDriver(driver);
+    }
+
     public int getDoors() {
         return doors;
     }
