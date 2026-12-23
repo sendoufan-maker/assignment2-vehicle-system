@@ -87,6 +87,16 @@ The compiler creates `out` if it does not exist. You can instead use
 `javac *.java` and `java Main` after changing into `src` (the assignment's
 short form); that places `.class` files in `src`, which Git ignores.
 
+To run directly from VS Code, open the repository root, install the Microsoft
+**Extension Pack for Java**, and select **Run and Debug > Main**. The checked-in
+VS Code settings identify `src` and `tests` as source folders.
+
+If PowerShell reports that `debugjava.ps1` is blocked by its execution policy,
+the standard `java` command does not need that helper. Run `java -cp out Main`
+directly. If a newer JDK compiled the files but `java` on your PATH is Java 8,
+recompile for Java 8 with `javac --release 8 -d out src\*.java` (PowerShell)
+or `javac --release 8 -d out src/*.java` (macOS / Linux).
+
 Run the dependency-free tests from the repository root:
 
 ```powershell

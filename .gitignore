@@ -6,7 +6,9 @@ bin/
 build/
 target/
 .idea/
-.vscode/
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
 *.iml
 .DS_Store
 Thumbs.db
